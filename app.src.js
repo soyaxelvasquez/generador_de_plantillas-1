@@ -555,7 +555,7 @@ function cargarSeccionesStorage() {
 // ════════════════════════════════
 //  SISTEMA DE SEGURIDAD / CONTRASEÑA DE ACCESO
 // ════════════════════════════════
-const DEFAULT_PASS_HASH = 'db79cf39950ba6effffafefd10a0fd2ad8b37e33c9d77160fe7c3190b1fb17c2'; // SHA-256 para 5754986
+const DEFAULT_PASS_HASH = 'db79cf39950ba6effffafefd10a0fd2ad8b37e33c9d77160fe7c3190b1fb17c2'; // SHA-256 para Access-Key
 
 async function getSha256(str) {
   const enc = new TextEncoder().encode(str);
